@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/37028602/README.md)
 # Elias Springer
 
 **Senior Product Manager · Applied AI · Consumer Lending**
