@@ -19,6 +19,8 @@ I built an email search and question-answering system in Python and tested four 
 
 Three emails per search was cheaper, but the assistant left one question unanswered. I prioritized coverage. With only 25 questions, I’d repeat the comparison on unseen cases before deploying either version.
 
+[View the full experiment, methodology and results →](https://github.com/elspringer70/rag-retrieval-optimization)
+
 <details>
 <summary>Method and limitations</summary>
 
